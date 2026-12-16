@@ -167,10 +167,11 @@ Web3 URL 残酷共学将基于自愿自主建立「Web3 URL 残酷共学开源�
 | [coder-blockchain](https://github.com/IntensiveCoLearning/Web3-URL/blob/main/coder-blockchain.md) | ✅ |   | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | |
 | [Tommy-LXDAO](https://github.com/IntensiveCoLearning/Web3-URL/blob/main/Tommy-LXDAO.md) | ✅ | ✅ | ✅ | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | |
 | [happyishappy666](https://github.com/IntensiveCoLearning/Web3-URL/blob/main/happyishappy666.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ⭕️ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | |
-| [XieJunhua](https://github.com/IntensiveCoLearning/Web3-URL/blob/main/XieJunhua.md) | ✅ |   | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | |
+| [XieJunhua](https://github.com/IntensiveCoLearning/Web3-URL/blob/main/XieJunhua.md) | ✅ | ⭕️ |   | ⭕️ | ❌ | | | | | | | | | | | | | | | | |
 | [cherry-yl-sh](https://github.com/IntensiveCoLearning/Web3-URL/blob/main/cherry-yl-sh.md) | ✅ | ✅ | ⭕️ | ✅ | ✅ | ⭕️ | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | |
 | [monnaliya](https://github.com/IntensiveCoLearning/Web3-URL/blob/main/monnaliya.md) | ✅ |   | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | |
 <!-- END_COMMIT_TABLE -->
+
 
 
 
